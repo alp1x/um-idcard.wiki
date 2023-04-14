@@ -1,10 +1,10 @@
 #### qb-inventory or lj-inventory delete this
-######  https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2439
-###### https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2462
+* https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2439
+* https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2462
 
 #### qb-inventory or lj-inventory replace this
-###### https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2366
-###### https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2373
+* https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2366
+* https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2373
 ```lua 
 local cardlist = {"id_card", "driver_license", "weaponlicense", "lawyerpass"}
 if string.find(table.concat(cardlist, ","), itemData["name"]) then
@@ -14,14 +14,14 @@ if string.find(table.concat(cardlist, ","), itemData["name"]) then
 ```
 
 #### qb-multicharacter replace this
-###### https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L120
-###### https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L126
+* https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L120
+* https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L126
 ```lua 
 exports['um-idcard']:CreateMetaLicense(src, {'id_card','driver_license'})
 ```
 
 #### qb-cityhall replace this
-###### https://github.com/qbcore-framework/qb-cityhall/blob/main/server/main.lua#L23
+* https://github.com/qbcore-framework/qb-cityhall/blob/main/server/main.lua#L23
 ```lua 
 local function giveStarterItems()
     local Player = QBCore.Functions.GetPlayer(source)
@@ -29,7 +29,7 @@ local function giveStarterItems()
     exports['um-idcard']:CreateMetaLicense(source, {'id_card','driver_license'})
 end
 ```
-###### https://github.com/qbcore-framework/qb-cityhall/blob/main/server/main.lua#L53
+* https://github.com/qbcore-framework/qb-cityhall/blob/main/server/main.lua#L53
 ```lua
 RegisterNetEvent('qb-cityhall:server:requestId', function(item, hall)
     local src = source
