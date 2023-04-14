@@ -12,6 +12,30 @@ if string.find(table.concat(cardlist, ","), itemData["name"]) then
     QBCore.Functions.Notify(source, Lang:t("notify.yhg") ..GetPlayerName(id).." "..amount.." "..itemData["name"].. "", "success")
     return
 ```
+> This is just an example. Please do not copy and paste it directly without understanding what it does.
+```lua
+if itemData then
+    local info = {}
+    local cardlist = {"id_card", "driver_license", "weaponlicense", "lawyerpass"}
+
+    if string.find(table.concat(cardlist, ","), itemData["name"]) then
+        exports['um-idcard']:CreateMetaLicense(source, itemData["name"])
+        QBCore.Functions.Notify(source, "Başarılı bir şekilde " ..GetPlayerName(id).." adlı oyuncuya "..amount.." tane "..itemData["name"].. " verildi.", "success")
+        return 
+    elseif itemData["type"] == "weapon" then
+        amount = 1
+        info.serie = tostring(QBCore.Shared.RandomInt(2) .. QBCore.Shared.RandomStr(3) .. QBCore.Shared.RandomInt(1) .. QBCore.Shared.RandomStr(2) .. QBCore.Shared.RandomInt(3) .. QBCore.Shared.RandomStr(4))
+        info.quality = 100
+    elseif itemData["name"] == "harness" then
+        info.uses = 20
+    elseif itemData["name"] == "markedbills" then
+        info.worth = math.random(5000, 10000)
+    elseif itemData["name"] == "labkey" then
+        info.lab = exports["qb-methlab"]:GenerateRandomLab()
+    elseif itemData["name"] == "printerdocument" then
+        info.url = "https://cdn.discordapp.com/attachments/870094209783308299/870104331142189126/Logo_-_Display_Picture_-_Stylized_-_Red.png"
+    end
+```
 
 #### qb-inventory or lj inventory replace this
 * https://github.com/qbcore-framework/qb-inventory/blob/main/html/js/app.js#L402
