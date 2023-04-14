@@ -13,6 +13,12 @@ if string.find(table.concat(cardlist, ","), itemData["name"]) then
     return
 ```
 
+#### qb-inventory or lj inventory replace this
+* https://github.com/qbcore-framework/qb-inventory/blob/main/html/js/app.js#L402
+```lua
+itemData.info.sex +
+```
+
 #### qb-multicharacter replace this
 * https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L120
 * https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L126
