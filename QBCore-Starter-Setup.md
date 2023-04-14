@@ -43,6 +43,10 @@ if itemData then
 ```lua
 itemData.info.sex +
 ```
+* https://github.com/qbcore-framework/qb-inventory/blob/main/html/js/app.js#L435
+```lua
+itemData.info.citizenid +
+```
 
 #### qb-multicharacter replace this
 * https://github.com/qbcore-framework/qb-multicharacter/blob/main/server/main.lua#L120
