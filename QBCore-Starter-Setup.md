@@ -1,4 +1,3 @@
-# QBCore Starter Setup
 #### qb-inventory or lj-inventory delete this
 ######  https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2439
 ###### https://github.com/qbcore-framework/qb-inventory/blob/main/server/main.lua#L2462
