@@ -12,6 +12,7 @@ if string.find(table.concat(cardlist, ","), itemData["name"]) then
     QBCore.Functions.Notify(source, Lang:t("notify.yhg") ..GetPlayerName(id).." "..amount.." "..itemData["name"].. "", "success")
     return
 ```
+
 > This is just an example to prevent you from making mistakes, do not use this code.
 ```lua
 if itemData then
