@@ -92,3 +92,7 @@ xPlayer.triggerEvent('esx:playerLoaded',
     exports['um-idcard']:CreateMetaLicense(xPlayer.source, 'id_card')
   end
 ```
+
+### Giveitem
+> dont use /giveitem idcard etc, you can use this 
+* https://github.com/alp1x/um-idcard-menu
